@@ -1,0 +1,1 @@
+Basic page design for the "Hello_World" Wiki. This is a wiki committed to the "Hello_World" project on GitHub, created by user "mpekim".
